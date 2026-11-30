@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakshay Men's Parlour - Yashoda Nagar, Nagpur | Request on WhatsApp</title>
+<meta name="description" content="Lakshay Men's Parlour, Yashoda Nagar Nagpur. Haircuts, shaves, d-tan, facials, colour and spa at honest prices. Request an appointment on WhatsApp in 30 seconds.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="lk-head">
+  <a class="lk-logo" href="#top">LAKSHAY<small>MEN'S PARLOUR</small></a>
+  <nav class="lk-nav">
+    <a href="#services">Price list</a>
+    <a href="#book">Request</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#styles">Styles</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="lk-bookbtn" href="#book">Request a slot</a>
+</header>
+
+<section class="lk-hero" id="top">
+  <div class="lk-hero-bg"></div>
+  <div class="lk-frame" aria-hidden="true"></div>
+  <div class="lk-hero-in">
+    <p class="lk-shopname">Lakshay<small>Men's Parlour</small></p>
+    <p class="lk-kicker">Yashoda Nagar &middot; Nagpur</p>
+    <div class="lk-orn" aria-hidden="true"><span></span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#d9a441" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg><span></span></div>
+    <h1>Look Good.<br>Feel Great.<br><em>Always.</em></h1>
+    <p class="lk-sub">Haircuts, shaves, d-tan, facials and hair spa at honest prices. Pick your service, tap a slot, send the request on WhatsApp. No app, no account, no advance payment.</p>
+    <div class="lk-cta">
+      <a class="lk-btn lk-btn-gold" href="#book">Request appointment</a>
+      <a class="lk-btn lk-btn-ghost" href="#services">See price list</a>
+    </div>
+    <div class="lk-hero-meta">
+      <span>13 services</span>
+      <span class="lk-dot"></span>
+      <span>Starting at just &#8377;70</span>
+      <span class="lk-dot"></span>
+      <span>Walk-ins welcome</span>
+    </div>
+  </div>
+</section>
+
+<section class="lk-strip">
+  <div><b>13</b><span>services, honest prices</span></div>
+  <div><b>&#8377;70</b><span>starting price</span></div>
+  <div><b>30 sec</b><span>WhatsApp request</span></div>
+  <div><b>+1 mo</b><span>free re-visit reminder</span></div>
+</section>
+
+<section class="lk-sec" id="services">
+  <p class="lk-tag">Price list</p>
+  <h2>Services &amp; prices</h2>
+  <p class="lk-note">Every price straight from the shop's rate card. Tap any service to add it to your request.</p>
+  <div class="lk-tabs" id="svcTabs">
+    <button class="lk-tab on" data-cat="all">All</button>
+    <button class="lk-tab" data-cat="cuts">Cuts &amp; Beard</button>
+    <button class="lk-tab" data-cat="skin">Skin &amp; Spa</button>
+    <button class="lk-tab" data-cat="colour">Colour</button>
+  </div>
+  <div class="lk-svcs" id="svcList"></div>
+</section>
+
+<section class="lk-sec lk-book" id="book">
+  <p class="lk-tag">Appointments</p>
+  <h2>Request an appointment</h2>
+  <p class="lk-note">Pick one or more services, choose your preferred day and time, then send the request on WhatsApp. The parlour confirms your slot there.</p>
+
+  <div class="lk-step" data-step="1">
+    <h3><span>1</span> Pick your services</h3>
+    <div class="lk-chips" id="bkSvc"></div>
+  </div>
+
+  <div class="lk-step" data-step="2">
+    <h3><span>2</span> Pick a day</h3>
+    <div class="lk-chips lk-days" id="bkDay"></div>
+  </div>
+
+  <div class="lk-step" data-step="3">
+    <h3><span>3</span> Pick a time</h3>
+    <div class="lk-chips lk-times" id="bkTime"></div>
+  </div>
+
+  <div class="lk-step" data-step="4">
+    <h3><span>4</span> Your details</h3>
+    <div class="lk-fields">
+      <input id="bkName" type="text" placeholder="Your name" autocomplete="name">
+      <input id="bkPhone" type="tel" placeholder="Phone (optional)" autocomplete="tel">
+    </div>
+  </div>
+
+  <div class="lk-summary" id="bkSummary">Select a service to begin</div>
+  <button class="lk-btn lk-btn-gold lk-confirm" id="bkGo" disabled>Send request on WhatsApp</button>
+
+  <div class="lk-done" id="bkDone" hidden>
+    <h3>Request sent!</h3>
+    <p>We opened WhatsApp with your appointment request. Just press send there. Nothing is booked yet - the parlour confirms your slot on WhatsApp itself.</p>
+    <p class="lk-remind-t">Most men need a cleanup every 3-4 weeks. Want a nudge?</p>
+    <div class="lk-cta">
+      <button class="lk-btn lk-btn-gold" id="bkIcs">Add 1-month reminder to calendar</button>
+      <button class="lk-btn lk-btn-ghost" id="bkAgain">Send another request</button>
+    </div>
+  </div>
+</section>
+
+<section class="lk-sec" id="gallery">
+  <p class="lk-tag">Inside the parlour</p>
+  <h2>The chair is waiting</h2>
+  <div class="lk-gal">
+    <figure><img src="photos/cut.jpg" alt="Barber finishing a haircut with comb and scissors" loading="lazy"></figure>
+    <figure><img src="photos/interior.jpg" alt="Leather parlour chairs and wooden cabinets" loading="lazy"></figure>
+    <figure><img src="photos/brush.jpg" alt="Classic shaving brush in a brass bowl" loading="lazy"></figure>
+    <figure><img src="photos/shop.jpg" alt="Inside the parlour - chairs and mirrors" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="lk-sec" id="styles">
+  <p class="lk-tag">Hair styles</p>
+  <h2>Pick your look</h2>
+  <p class="lk-note">Some popular cuts. Show the photo to the barber and get the same.</p>
+  <div class="lk-gal lk-styles">
+    <figure><img src="photos/styles/undercut.jpg" alt="Undercut haircut style" loading="lazy"><figcaption>Undercut</figcaption></figure>
+    <figure><img src="photos/styles/low-fade.jpg" alt="Low Fade haircut style" loading="lazy"><figcaption>Low Fade</figcaption></figure>
+    <figure><img src="photos/styles/high-fade.jpg" alt="High Fade haircut style" loading="lazy"><figcaption>High Fade</figcaption></figure>
+    <figure><img src="photos/styles/textured-crop.jpg" alt="Textured Crop haircut style" loading="lazy"><figcaption>Textured Crop</figcaption></figure>
+    <figure><img src="photos/styles/taper-fade.jpg" alt="Taper Fade haircut style" loading="lazy"><figcaption>Taper Fade</figcaption></figure>
+    <figure><img src="photos/styles/side-part.jpg" alt="Classic Side Part haircut style" loading="lazy"><figcaption>Classic Side Part</figcaption></figure>
+  </div>
+</section>
+
+<section class="lk-sec lk-visit" id="visit">
+  <p class="lk-tag">Visit us</p>
+  <h2>Find the parlour</h2>
+  <div class="lk-visit-grid">
+    <div class="lk-card">
+      <h4>Address</h4>
+      <p class="lk-bn-wrap"><span class="lk-bn">Lakshay Men's Parlour</span>Plot No. 1, Ambedkar Society,<br>Yashoda Nagar, Nagpur</p>
+      <p class="lk-rate"><a class="lk-ratebtn" href="https://www.google.com/maps/search/?api=1&query=Lakshay+Men%27s+Parlour+Yashoda+Nagar+Nagpur" target="_blank" rel="noopener">&#9733;&#9733;&#9733;&#9733;&#9733; Rate us on Google</a></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=Lakshay+Men%27s+Parlour+Yashoda+Nagar+Nagpur" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    </div>
+    <div class="lk-card">
+      <h4>Call</h4>
+      <p><a href="tel:+917350258031">73502 58031</a><br><span class="lk-dim">Arun Nagpure</span></p>
+      <p class="lk-dim">Call for today's timings and wait time.</p>
+    </div>
+    <div class="lk-card">
+      <h4>WhatsApp</h4>
+      <p><a id="waLink" href="https://wa.me/917350258031" target="_blank" rel="noopener">Message the parlour</a></p>
+      <p class="lk-dim">Fastest way to reach the parlour.</p>
+    </div>
+  </div>
+  <div class="lk-branch2">
+    <hr class="lk-sep">
+    <h3 class="lk-bname">Second Branch</h3>
+    <div class="lk-visit-grid">
+      <div class="lk-card">
+        <h4>Address</h4>
+        <p class="lk-bn-wrap"><span class="lk-bn">New Lakshay Men's Parlour</span>Safalya Heritage 5, Prithviraj Nagar,<br>Beltarodi, Besa Pipla, Nagpur 440037</p>
+        <p class="lk-rate"><a class="lk-ratebtn" href="https://maps.app.goo.gl/m3wna8RaMy8guNw56" target="_blank" rel="noopener">&#9733;&#9733;&#9733;&#9733;&#9733; Rate us on Google</a></p>
+        <p><a href="https://maps.app.goo.gl/m3wna8RaMy8guNw56" target="_blank" rel="noopener">Open in Google Maps</a></p>
+      </div>
+      <div class="lk-card">
+        <h4>Call</h4>
+        <p><a href="tel:+918103556443">81035 56443</a></p>
+        <p class="lk-dim">Call for today's timings and wait time.</p>
+      </div>
+      <div class="lk-card">
+        <h4>WhatsApp</h4>
+        <p><a href="https://wa.me/918103556443" target="_blank" rel="noopener">Message the parlour</a></p>
+        <p class="lk-dim">Fastest way to reach the parlour.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="lk-foot">
+  <p class="lk-flogo">LAKSHAY <small>MEN'S PARLOUR</small></p>
+  <p class="lk-dim">Look Good. Feel Great. Always.</p>
+  <p class="lk-credit">Website by PS Digital Solution</p>
+</footer>
+
+<script src="app.js"></script>
+</body></html>
